@@ -103,19 +103,6 @@ plt.ylabel("Actual")
 plt.show()
 plt.savefig("dashboard/confusion_matrix.png", bbox_inches='tight')
 plt.close()
-print("\nKey Observations:")
-print("- Model performs well for non-churn customers")
-print("- Recall for churn customers is lower → improvement needed")
-
-
-# BUSINESS INSIGHTS
-
-print("\nBUSINESS INSIGHTS:")
-print("- Month-to-month contracts have highest churn")
-print("- Long-term contracts reduce churn significantly")
-print("- Churn rate is approximately 26%")
-print("- Customer tenure and pricing impact churn")
-
 
 # SAVE MODEL
 
