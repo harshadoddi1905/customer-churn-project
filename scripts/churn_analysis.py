@@ -48,7 +48,6 @@ df['Churn'].value_counts().plot(kind='bar', color=['blue','orange'])
 plt.title("Churn Distribution")
 plt.xlabel("Churn")
 plt.ylabel("Count")
-plt.show()
 plt.savefig("dashboard/churn_distribution.png", bbox_inches='tight')
 plt.close()
 
@@ -95,12 +94,11 @@ print(classification_report(y_test, y_pred))
 
 # Confusion Matrix
 cm = confusion_matrix(y_test, y_pred)
-plt.figure(figsize=(5,4))
+plt.figure(figsize=(6,5))
 sns.heatmap(cm, annot=True, fmt='d', cmap='Blues')
 plt.title("Confusion Matrix")
 plt.xlabel("Predicted")
 plt.ylabel("Actual")
-plt.show()
 plt.savefig("dashboard/confusion_matrix.png", bbox_inches='tight')
 plt.close()
 
